@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/purple"
+        android:padding="12dp"
+        android:text="Stories App"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@+id/textView"
+        app:layout_constraintBottom_toTopOf="@+id/buttonBottom">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/red_dead_revolver" />
+
+            <TextView
+                android:id="@+id/judul1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Awal Legenda Wild West Dimulai"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/deskripsi1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Red Dead Revolver menjadi awal dari kisah epik dunia koboi garapan Rockstar. Pemain berperan sebagai Red Harlow, pemburu bayaran yang menuntut balas atas kematian orang tuanya. Dengan gaya tembak klasik dan nuansa western autentik, game ini membuka jalan bagi seri Red Dead berikutnya."
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/btnSuka1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Suka" />
+
+                <Button
+                    android:id="@+id/btnBagikan1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Bagikan" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/judul2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Perjalanan Penebusan di Dunia Koboi yang Kejam"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/deskripsi2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mengisahkan John Marston, mantan penjahat yang berusaha menebus masa lalunya di era berakhirnya Wild West. Red Dead Redemption memadukan aksi, drama, dan dunia terbuka yang luas dengan kisah emosional tentang keluarga, kehormatan, dan pengampunan."
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="16dp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/red_dead_redemption" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/btnSuka2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Suka" />
+
+                <Button
+                    android:id="@+id/btnBagikan2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Bagikan" />
+            </LinearLayout>
+
+            <!-- ITEM 3 -->
+            <ImageView
+                android:id="@+id/imageView3"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:layout_marginTop="16dp"
+                android:src="@drawable/red_dead_redemption_2" />
+
+            <TextView
+                android:id="@+id/judul3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sebuah Mahakarya Tentang Persaudaraan dan Pengkhianatan"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/deskripsi3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Berlatar sebelum kisah John Marston, game ini mengikuti Arthur Morgan, anggota geng Van der Linde yang harus memilih antara kesetiaan dan moralitas. Dengan grafis memukau dan cerita mendalam, Red Dead Redemption 2 disebut sebagai salah satu game terbaik sepanjang masa."
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/btnSuka3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Suka" />
+
+                <Button
+                    android:id="@+id/btnBagikan3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Bagikan" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/buttonBottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tombol Ada di Bawah"
+        android:backgroundTint="@color/purple"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
